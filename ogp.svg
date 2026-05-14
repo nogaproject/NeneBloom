@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#050511"/>
+      <stop offset=".55" stop-color="#101046"/>
+      <stop offset="1" stop-color="#2a082c"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="120" x2="1040" y1="120" y2="510">
+      <stop stop-color="#42f6ff"/>
+      <stop offset=".5" stop-color="#ff4fd8"/>
+      <stop offset="1" stop-color="#ffe66d"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#fff">
+    <path d="M0 120H1200M0 240H1200M0 360H1200M0 480H1200"/>
+    <path d="M160 0V630M320 0V630M480 0V630M640 0V630M800 0V630M960 0V630"/>
+  </g>
+  <circle cx="925" cy="190" r="190" fill="none" stroke="#42f6ff" stroke-width="2" opacity=".6"/>
+  <circle cx="925" cy="190" r="125" fill="none" stroke="#ff4fd8" stroke-width="2" opacity=".7"/>
+  <text x="82" y="260" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="128" font-weight="900" letter-spacing="0">NENE</text>
+  <text x="82" y="392" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="128" font-weight="900" letter-spacing="0">BLOOM</text>
+  <text x="82" y="500" fill="url(#neon)" filter="url(#glow)" font-family="Inter,Arial,sans-serif" font-size="80" font-weight="900" letter-spacing="0">PORTAL</text>
+  <text x="86" y="112" fill="#42f6ff" font-family="Arial,sans-serif" font-size="28" font-weight="700">MOMOSUZU NENE 1ST LIVE SITEMAP</text>
+</svg>

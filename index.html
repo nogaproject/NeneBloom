@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NENE BLOOM PORTAL | 桃鈴ねね 1st Live Sitemap</title>
+    <meta
+      name="description"
+      content="桃鈴ねね 1st Live 特設サイトへ視覚的にアクセスできる、非公式ファン制作の探索型サイトマップ兼ポータルサイト。NEWS、TICKET、MERCH、ALBUM、VIDEO、INFORMATIONへの導線を未来感あるUIで整理。"
+    />
+    <meta name="theme-color" content="#050511" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="NENE BLOOM PORTAL | Sitemap & Portal" />
+    <meta
+      property="og:description"
+      content="花咲くライブ情報へ飛び込む、非公式ファン制作のネオンHUD型サイトマップ。"
+    />
+    <meta property="og:url" content="https://nenenenenenenene.hololivepro.com/" />
+    <meta property="og:image" content="ogp.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@700;800;900&family=Noto+Sans+JP:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" aria-live="polite">
+      <div class="loader__mark">NENE</div>
+      <div class="loader__bar"><span></span></div>
+      <p>PORTAL BOOTING</p>
+    </div>
+
+    <canvas class="particle-field" aria-hidden="true"></canvas>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-orbit" aria-hidden="true"></div>
+
+    <header class="site-header" data-section-nav>
+      <a class="brand" href="#top" aria-label="NENE BLOOM PORTAL top">
+        <span>NENE</span>
+        <small>BLOOM PORTAL</small>
+      </a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="site-menu" class="site-nav" aria-label="Primary navigation">
+        <a href="#about">ABOUT</a>
+        <a href="#contents">CONTENTS</a>
+        <a href="#links">LINKS</a>
+        <a href="#news">NEWS</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="top" class="hero section">
+        <div class="hero__rings" aria-hidden="true"></div>
+        <div class="hero__content reveal">
+          <p class="eyebrow">Momosuzu Nene 1st Live Navigation</p>
+          <h1>
+            NENE<br />
+            BLOOM<br />
+            PORTAL
+          </h1>
+          <p class="hero__lead">
+            桃鈴ねね 1st Live「花咲く＊ねねねねねねねね超開花！」特設サイトへ、
+            迷わず、楽しく、光の航路でたどり着くためのサイトマップ。
+            公式素材を使わず、図形とタイポグラフィで構成した非公式ファンサイトです。
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#contents">探索を開始</a>
+            <a class="button button--ghost" href="https://nenenenenenenene.hololivepro.com/" target="_blank" rel="noopener">公式サイトへ</a>
+          </div>
+        </div>
+        <div class="hero__panel reveal" aria-label="Live event summary">
+          <span class="panel-kicker">LIVE SITE</span>
+          <strong>花咲く＊ねねねねねねねね超開花！</strong>
+          <dl>
+            <div><dt>MODE</dt><dd>SITEMAP / PORTAL</dd></div>
+            <div><dt>FOCUS</dt><dd>NEWS / TICKET / MERCH / ALBUM / VIDEO</dd></div>
+            <div><dt>STATUS</dt><dd>EXPLORE READY</dd></div>
+          </dl>
+        </div>
+        <a class="scroll-cue" href="#about" aria-label="Scroll to about">
+          <span></span>
+          SCROLL
+        </a>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">ABOUT</p>
+          <h2>リンク集ではなく、ライブ会場へ入る前のロビー。</h2>
+        </div>
+        <div class="about__grid">
+          <article class="info-tile reveal">
+            <span>01</span>
+            <h3>世界観へ接続</h3>
+            <p>黒とネオンの空間に、花開くピンクとシアンを重ねたイベントポータル。</p>
+          </article>
+          <article class="info-tile reveal">
+            <span>02</span>
+            <h3>迷わない構造</h3>
+            <p>NEWS、TICKET、MERCHなど、目的別に入口を明確化。派手でも現在地を失わない設計。</p>
+          </article>
+          <article class="info-tile reveal">
+            <span>03</span>
+            <h3>軽量な演出</h3>
+            <p>CSSアニメーションとCanvas粒子で、GitHub Pagesでも軽く動く没入感を実装。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contents" class="contents section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">CONTENTS MAP</p>
+          <h2>光るノードを選んで、目的地へジャンプ。</h2>
+        </div>
+        <div class="map-shell reveal">
+          <svg class="map-lines" viewBox="0 0 1000 580" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M500 290 C390 210 300 120 170 135" />
+            <path d="M500 290 C430 155 570 95 735 120" />
+            <path d="M500 290 C650 235 780 260 870 345" />
+            <path d="M500 290 C410 400 305 480 170 445" />
+            <path d="M500 290 C575 420 705 500 835 455" />
+            <path d="M500 290 C500 220 500 160 500 90" />
+          </svg>
+          <div class="map-core">
+            <span>PORTAL</span>
+            <strong>超開花</strong>
+          </div>
+          <div class="node-grid" id="nodeGrid"></div>
+        </div>
+      </section>
+
+      <section id="links" class="links section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">LINKS</p>
+          <h2>よく使う入口を、フェスのタイムテーブルみたいに。</h2>
+        </div>
+        <div class="link-board reveal" id="linkBoard"></div>
+      </section>
+
+      <section id="news" class="news section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">NEWS</p>
+          <h2>最新情報の灯台。</h2>
+        </div>
+        <div class="news-card reveal">
+          <time datetime="2026-05-14">2026.05.14</time>
+          <h3>桃鈴ねね 1st Live 特設サイトがオープン</h3>
+          <p>
+            公式サイトでライブ、チケット、グッズ、アルバム、映像などの情報が公開されています。
+            このポータルは各情報へのアクセスを再整理した非公式ファン制作のサイトマップです。
+          </p>
+          <a href="https://nenenenenenenene.hololivepro.com/#news" target="_blank" rel="noopener">NEWSを見る</a>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">CONTACT</p>
+          <h2>公式情報は、必ず公式導線から。</h2>
+        </div>
+        <div class="contact__panel reveal">
+          <p>
+            本サイトはGitHub Pages向けの非公式ファン制作サイトマップ兼ポータルです。公式画像・公式ビジュアル素材は使用していません。
+            チケット、商品、イベント詳細、お問い合わせは公式サイトおよびhololive production公式導線をご確認ください。
+          </p>
+          <div class="contact__actions">
+            <a class="button button--primary" href="https://nenenenenenenene.hololivepro.com/" target="_blank" rel="noopener">公式特設サイト</a>
+            <a class="button button--ghost" href="https://hololivepro.com/" target="_blank" rel="noopener">hololive production</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>NENE BLOOM PORTAL / Unofficial fan sitemap for GitHub Pages / No official images used</p>
+      <a href="#top">BACK TO TOP</a>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
